@@ -1,0 +1,67 @@
+{
+  "dataset": "CIFAR-10",
+  "reference_n": 600,
+  "test_n": 600,
+  "reference_rbf_sigma": 3.5172838946944873,
+  "rows": [
+    {
+      "condition": "rotation:0",
+      "accuracy": 0.275,
+      "sliced_wasserstein": 0.029920848964835756,
+      "mmd2_biased": 0.0007830019725287851
+    },
+    {
+      "condition": "rotation:10",
+      "accuracy": 0.25833333333333336,
+      "sliced_wasserstein": 0.03033668992400299,
+      "mmd2_biased": 0.002060098322746784
+    },
+    {
+      "condition": "rotation:20",
+      "accuracy": 0.24166666666666667,
+      "sliced_wasserstein": 0.04307620280977424,
+      "mmd2_biased": 0.005654880779947469
+    },
+    {
+      "condition": "rotation:30",
+      "accuracy": 0.245,
+      "sliced_wasserstein": 0.056975554732339194,
+      "mmd2_biased": 0.010747843742425767
+    },
+    {
+      "condition": "brightness:0.6",
+      "accuracy": 0.19166666666666668,
+      "sliced_wasserstein": 0.1866547849243481,
+      "mmd2_biased": 0.12942501643691928
+    },
+    {
+      "condition": "brightness:1.4",
+      "accuracy": 0.2966666666666667,
+      "sliced_wasserstein": 0.1446190993022128,
+      "mmd2_biased": 0.05131084036402156
+    },
+    {
+      "condition": "noise:0.04",
+      "accuracy": 0.25,
+      "sliced_wasserstein": 0.058465056466168154,
+      "mmd2_biased": 0.006525548840434325
+    },
+    {
+      "condition": "noise:0.08",
+      "accuracy": 0.225,
+      "sliced_wasserstein": 0.13025324239984176,
+      "mmd2_biased": 0.04701314599510664
+    },
+    {
+      "condition": "noise:0.12",
+      "accuracy": 0.17666666666666667,
+      "sliced_wasserstein": 0.21990555315901672,
+      "mmd2_biased": 0.14447997272082636
+    }
+  ],
+  "spearman_vs_error": {
+    "sliced_wasserstein": 0.5833333333333334,
+    "mmd2_biased": 0.6
+  },
+  "notes": "64 fixed random projections; biased RBF MMD^2; shifts share test images and are not independent."
+}
