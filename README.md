@@ -136,6 +136,54 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Out-of-Distribution Detection* — [GitHub repository](https://github.com/Patotricks15/ood-detection-research).
 
+### 23. Qdrant Approximate Versus Exact Search — Pilot
+
+**Abstract.** This pilot evaluates HNSW against exact Qdrant search over public SciFact embeddings. With m=8, increasing ef from 16 to 128 increased mean recall of the exact top ten from 0.892 to 0.996; relevance and batch timing were also measured. Results reflect one small collection, one model, and a single shared-host timing run, not production latency guarantees.
+
+**Reference:** Patotricks15, *Qdrant ANN Recall* — [GitHub repository](https://github.com/Patotricks15/qdrant-ann-recall).
+
+### 24. Qdrant Quantization — Pilot
+
+**Abstract.** Scalar and binary vector quantization are compared with float32 search, with and without rescoring. In this experiment, scalar quantization without rescoring retained 0.976 of exact top-ten neighbors, while binary retained 0.563; binary rescoring increased this to 0.741. Allocated collection-directory bytes include original vectors and indexing structures, and no RAM savings or general speedup is claimed.
+
+**Reference:** Patotricks15, *Qdrant Quantization Audit* — [GitHub repository](https://github.com/Patotricks15/qdrant-quantization-audit).
+
+### 25. Dense and Lexical Retrieval Fusion — Pilot
+
+**Abstract.** On SciFact, exact dense retrieval in Qdrant and a locally computed BM25 ranking are combined with reciprocal rank fusion. nDCG@10 is 0.645 for dense search, 0.663 for BM25, and 0.680 for the fusion. The BM25 index and fusion run outside Qdrant, so this is not a benchmark of its native hybrid implementation.
+
+**Reference:** Patotricks15, *Qdrant Hybrid Retrieval* — [GitHub repository](https://github.com/Patotricks15/qdrant-hybrid-retrieval).
+
+### 26. Filtered Qdrant Search — Pilot
+
+**Abstract.** This experiment compares approximate filtered search with filtered exact search under synthetic metadata predicates. At approximately 0.7% eligibility, creating a payload index before ingestion yielded 1.000 exact-neighbor recall, versus 0.101 when creating it afterward in the measured run; the latter also returned fewer than ten results for all queries. The unusually low full-scan threshold and index-construction timing are deliberate experimental conditions, not default behavior or a general production claim.
+
+**Reference:** Patotricks15, *Qdrant Filtered Search* — [GitHub repository](https://github.com/Patotricks15/qdrant-filtered-search).
+
+### 27. Qdrant Index Growth and Drift — Pilot
+
+**Abstract.** Vectors are inserted in a fixed random-projection order to simulate changing distributions, comparing an incrementally updated index with a fresh rebuild at each corpus size. Both retain approximately 0.99 recall of exact top-ten neighbors in this small experiment. The order is synthetic and changes in distribution are confounded with collection size.
+
+**Reference:** Patotricks15, *Qdrant Index Drift* — [GitHub repository](https://github.com/Patotricks15/qdrant-index-drift).
+
+### 28. Embedding Geometry and Retrieval — Pilot
+
+**Abstract.** Exact Qdrant search is used to study the distribution of document appearances in query top-ten results and the relationship between similarity margins and relevance. The top-1 versus top-2 margin has a Spearman correlation of 0.549 with nDCG@10. This descriptive correlation does not establish a causal explanation, and the experiment uses one embedding model and dataset.
+
+**Reference:** Patotricks15, *Qdrant Embedding Geometry* — [GitHub repository](https://github.com/Patotricks15/qdrant-embedding-geometry).
+
+### 29. Document Chunking for Retrieval — Pilot
+
+**Abstract.** Full-document and chunk-level Qdrant retrieval are compared on the first 1,000 SciFact documents and 70 test queries with judged relevant documents in that subset. Full-document nDCG@10 is 0.788, versus 0.809–0.812 for the tested 64-word chunks; chunk retrieval uses more vectors and considers more initial candidates. Restricted qrels, the small query set, and the different candidate budgets limit comparison.
+
+**Reference:** Patotricks15, *Qdrant Chunking Research* — [GitHub repository](https://github.com/Patotricks15/qdrant-chunking-research).
+
+### 30. Selective Retrieval and Confidence — Pilot
+
+**Abstract.** Top similarity and the top-two similarity margin are evaluated as abstention scores for retrieval. A logistic model trained on 150 calibration queries reaches Brier 0.164 and ten-bin ECE 0.097 on 150 held-out queries when predicting whether the top document is judged relevant. Incomplete judgments, one small split, and bin-sensitive ECE prevent general claims about answer confidence.
+
+**Reference:** Patotricks15, *Qdrant Search Confidence* — [GitHub repository](https://github.com/Patotricks15/qdrant-search-confidence).
+
 ## Shared research themes
 
 - **Shortcut audits:** test whether simple artifacts explain benchmark results better than the intended signal.
