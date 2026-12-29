@@ -72,7 +72,7 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 ### 12. Code Generation Robustness — Static Pilot
 
-**Abstract.** This pilot compares generated Python for eight HumanEval problems under an original instruction and an added no-recursion requirement. Six outputs per condition parse successfully, and the requested top-level function appears in six original outputs and four constrained outputs; generation limits cause substantial truncation. No generated code or benchmark tests were executed because a sufficiently strong isolation boundary was unavailable. The static observations therefore do not establish correctness or functional robustness.
+**Abstract.** This pilot compares generated Python for eight HumanEval problems under an original instruction and an added no-recursion requirement. At 192 generated tokens, six outputs per condition parse successfully and the requested top-level function appears in six original outputs and four constrained outputs. With a 384-token limit, all outputs parse and the requested name appears in eight original and six constrained outputs, illustrating the influence of generation length. No generated code or benchmark tests were executed because a sufficiently strong isolation boundary was unavailable. These static observations therefore do not establish correctness or functional robustness.
 
 **Reference:** Patotricks15, *Code Generation Robustness* — [GitHub repository](https://github.com/Patotricks15/code-generation-robustness).
 
