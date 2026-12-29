@@ -58,6 +58,24 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Embedding Compression Audit* — [GitHub repository](https://github.com/Patotricks15/embedding-compression-audit).
 
+### 10. LLM Calibration Audit — Pilot
+
+**Abstract.** This pilot evaluates the confidence of Qwen2.5-0.5B-Instruct on a sample of 64 four-choice ARC-Challenge test questions, independently varying answer labels and presentation order. In the original condition, accuracy is 48.4%; temperature fitted on a separate validation sample reduces 10-bin ECE from 0.317 to 0.188 and NLL from 1.583 to 1.180, without changing accuracy. Reversing labels or presentation order frequently changes the selected answer. Results are conditional on forced-choice letter tokens and are limited to one small model and sample; TruthfulQA was not evaluated.
+
+**Reference:** Patotricks15, *LLM Calibration Audit* — [GitHub repository](https://github.com/Patotricks15/llm-calibration-audit).
+
+### 11. Human Preference Audit — Pilot
+
+**Abstract.** This pilot compares a small language model's forced choices with preference labels inferred from Reddit votes and timing in Stanford Human Preferences. Across 32 short-input posts and four counterbalanced conditions per pair, agreement averages 54.7% (bootstrap 95% interval 47.7%–62.5%), while a longer-response baseline agrees on 59.4% of pairs. Choices change under label and position swaps. The sample is small and nonrepresentative; these inferred labels do not establish universal preferences or general alignment.
+
+**Reference:** Patotricks15, *Human Preference Audit* — [GitHub repository](https://github.com/Patotricks15/human-preference-audit).
+
+### 12. Code Generation Robustness — Static Pilot
+
+**Abstract.** This pilot compares generated Python for eight HumanEval problems under an original instruction and an added no-recursion requirement. Six outputs per condition parse successfully, and the requested top-level function appears in six original outputs and four constrained outputs; generation limits cause substantial truncation. No generated code or benchmark tests were executed because a sufficiently strong isolation boundary was unavailable. The static observations therefore do not establish correctness or functional robustness.
+
+**Reference:** Patotricks15, *Code Generation Robustness* — [GitHub repository](https://github.com/Patotricks15/code-generation-robustness).
+
 ## Shared research themes
 
 - **Shortcut audits:** test whether simple artifacts explain benchmark results better than the intended signal.
@@ -67,4 +85,4 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 ## Portfolio
 
-All nine studies are maintained as standalone GitHub projects; the judge and RAG conflict studies are initial pilots. This repository provides a concise index and research abstracts; consult each linked project for its code, datasets, notebooks, and full results.
+All twelve studies are maintained as standalone GitHub projects; the judge, RAG conflict, calibration, preference, and code-generation studies are initial pilots. This repository provides a concise index and research abstracts; consult each linked project for its code, datasets, and full results.
