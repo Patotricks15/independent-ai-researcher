@@ -40,6 +40,18 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *LLM Contamination Audit* — [GitHub repository](https://github.com/Patotricks15/llm-contamination-audit).
 
+### 7. LLM Judge Bias Audit — Pilot
+
+**Abstract.** This controlled pilot investigates answer-position, label, and verbosity effects in an LLM judge using synthetic arithmetic questions. Answer order and label assignment are varied independently. In 192 forced-choice comparisons, Qwen2.5-0.5B-Instruct selected label A every time, including when A appeared second. The finding is specific to this model, prompt, and synthetic setup; it does not establish a general position or verbosity bias.
+
+**Reference:** Patotricks15, *LLM Judge Bias Audit* — [GitHub repository](https://github.com/Patotricks15/llm-judge-bias-audit).
+
+### 8. RAG Conflict Audit — Pilot
+
+**Abstract.** This pilot evaluates retrieval and generation when synthetic source documents disagree. BM25 retrieved both relevant documents for all 12 test questions, but none of the 24 standard conflicting-context outputs mentioned both values or used a conflict-related word under simple surface checks. Some responses were visibly truncated, and the automatic indicators do not establish factual accuracy or citation correctness. These results are preliminary and require evaluation on richer public datasets.
+
+**Reference:** Patotricks15, *RAG Conflict Audit* — [GitHub repository](https://github.com/Patotricks15/rag-conflict-audit).
+
 ## Shared research themes
 
 - **Shortcut audits:** test whether simple artifacts explain benchmark results better than the intended signal.
@@ -49,4 +61,4 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 ## Portfolio
 
-All six studies are maintained as standalone GitHub projects. This repository provides a concise index and research abstracts; consult each linked project for its code, datasets, notebooks, and full results.
+All eight studies are maintained as standalone GitHub projects; the last two are initial pilots. This repository provides a concise index and research abstracts; consult each linked project for its code, datasets, notebooks, and full results.
