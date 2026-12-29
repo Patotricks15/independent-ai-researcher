@@ -80,61 +80,61 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Abstract.** This pilot compares sliced Wasserstein distance and RBF MMD² in a CIFAR-10 model's representation space with classification error across nine image perturbation conditions. Spearman correlations are 0.58 and 0.60 respectively. The same test images are reused across conditions, and the model has only 28% clean test accuracy, so these correlations do not establish independent evidence or general predictive power.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 1 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/01-metric-shift/figure.png) · [results](foundational-math-ai/results/01-metric-shift/summary.json).
+**Reference:** Patotricks15, *Distribution Distance and Performance Shift* — [GitHub repository](https://github.com/Patotricks15/distribution-shift-metrics).
 
 ### 14. Low-Rank LLM Weights — Pilot
 
 **Abstract.** This experiment approximates the first attention query matrix of Qwen2.5-0.5B-Instruct with low-rank factors and evaluates a short WikiText-2 prefix. Rank-64 SVD yields perplexity 30.274 versus 30.263 for the original, whereas a rank-128 random subspace yields 34.702. Only one matrix is replaced: rank 64 reduces total model parameters by approximately 0.139%, and no practical speedup or broad model-quality claim is established.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 6 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/06-low-rank-llm/figure.png) · [results](foundational-math-ai/results/06-low-rank-llm/summary.json).
+**Reference:** Patotricks15, *Low-Rank LLM Weights* — [GitHub repository](https://github.com/Patotricks15/low-rank-llm-compression).
 
 ### 15. Neural Networks as Dynamical Systems — Pilot
 
 **Abstract.** A shared learned vector field is discretized using Euler or Heun steps for human-activity recognition, with held-out participants and matched input perturbations. Clean test accuracy ranges from 94.77% to 94.91% across the three configurations. This comparison uses a single training seed, and equal field evaluations do not imply equal execution time.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 7 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/07-neural-dynamics/figure.png) · [results](foundational-math-ai/results/07-neural-dynamics/summary.json).
+**Reference:** Patotricks15, *Neural Networks as Dynamical Systems* — [GitHub repository](https://github.com/Patotricks15/neural-dynamics-research).
 
 ### 16. Symmetry and Rotation Robustness — Pilot
 
 **Abstract.** Two small CIFAR-10 CNNs are compared with and without training-time rotation augmentation, using held-out rotations between −30° and +30°. At +30°, accuracy is 26.0% without augmentation and 24.4% with it in this run. Both models perform poorly on clean images, and a single seed cannot establish whether augmentation generally helps or hurts.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 11 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/11-symmetry/figure.png) · [results](foundational-math-ai/results/11-symmetry/summary.json).
+**Reference:** Patotricks15, *Symmetry and Rotation Robustness* — [GitHub repository](https://github.com/Patotricks15/rotation-symmetry-research).
 
 ### 17. Effective Representation Dimension — Pilot
 
 **Abstract.** Eight Fashion-MNIST networks are compared using the participation ratio of the covariance spectrum of their hidden activations. The exploratory Spearman correlation with test accuracy is 0.643 across widths and seeds. This statistic describes linear spectral concentration, not general nonlinear intrinsic dimensionality, and the comparison is not causal.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 12 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/12-intrinsic-dimension/figure.png) · [results](foundational-math-ai/results/12-intrinsic-dimension/summary.json).
+**Reference:** Patotricks15, *Effective Representation Dimension* — [GitHub repository](https://github.com/Patotricks15/representation-dimension-study).
 
 ### 18. Sparsity and Weight Pruning — Pilot
 
 **Abstract.** Global unstructured magnitude pruning is compared with three random masks on one trained Fashion-MNIST network, without retraining. At 50% zeroed weights, magnitude pruning retains 80.1% accuracy, while one random mask achieves 47.0%. The tensors remain dense, so no actual memory reduction or speedup was measured.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 13 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/13-sparsity/figure.png) · [results](foundational-math-ai/results/13-sparsity/summary.json).
+**Reference:** Patotricks15, *Sparsity and Weight Pruning* — [GitHub repository](https://github.com/Patotricks15/neural-network-pruning-study).
 
 ### 19. Laplace Uncertainty — Pilot
 
 **Abstract.** A regularized logistic model distinguishes sitting from standing using UCI HAR, comparing a point estimate, a Gaussian Laplace approximation, and an ensemble bootstrapped by training subject. Their test accuracies are close, ranging from 85.8% to 86.1%. The posterior approximation is local, observations within a subject are dependent, and the experiment does not establish an exact decomposition of uncertainty.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 17 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/17-laplace-uncertainty/figure.png) · [results](foundational-math-ai/results/17-laplace-uncertainty/summary.json).
+**Reference:** Patotricks15, *Laplace Uncertainty* — [GitHub repository](https://github.com/Patotricks15/laplace-uncertainty-study).
 
 ### 20. Probability Calibration — Pilot
 
 **Abstract.** Platt scaling and isotonic regression are fitted on held-out calibration data for a random forest trained on UCI Bank Marketing. Ten-bin ECE decreases from 0.0164 to 0.0088 and 0.0081 respectively, while isotonic NLL is worse than the uncalibrated model. A constant-prevalence predictor has near-zero ECE but substantially worse Brier score, illustrating why calibration alone is insufficient; row-level splitting cannot rule out repeated-client leakage.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 18 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/18-probability-calibration/figure.png) · [results](foundational-math-ai/results/18-probability-calibration/summary.json).
+**Reference:** Patotricks15, *Probability Calibration* — [GitHub repository](https://github.com/Patotricks15/probability-calibration-research).
 
 ### 21. Double Descent — Pilot
 
 **Abstract.** Minimum-norm regression on random Fourier features is evaluated on two Fashion-MNIST classes while model width crosses 256 training observations. Across three feature seeds, median test MSE peaks near 256 features and declines by width 512, both with clean and partially corrupted training labels. The images are shared across seeds, and the result is specific to this dataset and interpolation setup.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 19 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/19-double-descent/figure.png) · [results](foundational-math-ai/results/19-double-descent/summary.json).
+**Reference:** Patotricks15, *Double Descent* — [GitHub repository](https://github.com/Patotricks15/double-descent-research).
 
 ### 22. Out-of-Distribution Detection — Pilot
 
 **Abstract.** Maximum softmax and negative energy are tested for distinguishing CIFAR-10 images from SVHN digits, with thresholds selected only from in-distribution validation data. AUROC is 0.568 and 0.570 respectively, and most OOD images are accepted at the selected thresholds. Results are limited to one weak CIFAR classifier, one seed, and a single pair of datasets.
 
-**Reference:** Patotricks15, *Foundational Math for AI*, study 24 — [report and code](foundational-math-ai/README.md) · [figure](foundational-math-ai/results/24-ood-detection/figure.png) · [results](foundational-math-ai/results/24-ood-detection/summary.json).
+**Reference:** Patotricks15, *Out-of-Distribution Detection* — [GitHub repository](https://github.com/Patotricks15/ood-detection-research).
 
 ## Shared research themes
 
@@ -146,4 +146,4 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 ## Portfolio
 
-The first twelve studies link to standalone GitHub projects. The ten foundational-mathematics pilots are maintained together in [`foundational-math-ai/`](foundational-math-ai/), with code, figures, aggregated results, public data sources, methods, and limitations. Several studies are initial pilots; consult their reports before generalizing the findings.
+Each study links to its own GitHub repository, including code, figures, results, public data sources, methods, and limitations. Several studies are initial pilots; consult their reports before generalizing the findings.
