@@ -52,6 +52,12 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *RAG Conflict Audit* — [GitHub repository](https://github.com/Patotricks15/rag-conflict-audit).
 
+### 9. Embedding Compression Audit
+
+**Abstract.** This study compares 15 embedding representations on the public SciFact and NFCorpus retrieval datasets, combining PCA, projected-gradient subspaces, random projections, quantization, sparsification, and Hamming codes. Per-dimension int8 reduces accounted index storage by approximately 4× while retaining similar nDCG@10 to float32 on both collections. Binary sign codes reduce accounted storage by 32× but produce larger relevance and neighborhood losses. The evaluation also compares nearest-neighbor graphs and zero-dimensional persistence; these geometric summaries do not by themselves establish retrieval quality. Results are limited to one embedding model and two biomedical collections.
+
+**Reference:** Patotricks15, *Embedding Compression Audit* — [GitHub repository](https://github.com/Patotricks15/embedding-compression-audit).
+
 ## Shared research themes
 
 - **Shortcut audits:** test whether simple artifacts explain benchmark results better than the intended signal.
@@ -61,4 +67,4 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 ## Portfolio
 
-All eight studies are maintained as standalone GitHub projects; the last two are initial pilots. This repository provides a concise index and research abstracts; consult each linked project for its code, datasets, notebooks, and full results.
+All nine studies are maintained as standalone GitHub projects; the judge and RAG conflict studies are initial pilots. This repository provides a concise index and research abstracts; consult each linked project for its code, datasets, notebooks, and full results.
