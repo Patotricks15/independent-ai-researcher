@@ -148,9 +148,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Quantization Audit* — [GitHub repository](https://github.com/Patotricks15/qdrant-quantization-audit).
 
-### 25. Dense and Lexical Retrieval Fusion — Pilot
+### 25. Dense and Lexical Retrieval Fusion — Expanded Exploratory Study
 
-**Abstract.** On SciFact, exact dense retrieval in Qdrant and a locally computed BM25 ranking are combined with reciprocal rank fusion. nDCG@10 is 0.645 for dense search, 0.663 for BM25, and 0.680 for the fusion. The BM25 index and fusion run outside Qdrant, so this is not a benchmark of its native hybrid implementation.
+**Abstract.** This exploratory study compares exact dense retrieval in Qdrant, locally computed BM25 and reciprocal rank fusion on SciFact and NFCorpus. Primary fusion improves mean nDCG@10 over dense retrieval from 0.645 to 0.680 and from 0.317 to 0.344, respectively, although some individual queries worsen. The results are limited to two biomedical datasets and one encoder; BM25 and fusion run outside Qdrant, so this is not a benchmark of its native hybrid implementation.
 
 **Reference:** Patotricks15, *Qdrant Hybrid Retrieval* — [GitHub repository](https://github.com/Patotricks15/qdrant-hybrid-retrieval).
 
