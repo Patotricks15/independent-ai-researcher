@@ -70,9 +70,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Human Preference Audit* — [GitHub repository](https://github.com/Patotricks15/human-preference-audit).
 
-### 12. Code Generation Robustness — Static Pilot
+### 12. Code Generation Robustness — Expanded Static Study
 
-**Abstract.** This pilot compares generated Python for eight HumanEval problems under an original instruction and an added no-recursion requirement. At 192 generated tokens, six outputs per condition parse successfully and the requested top-level function appears in six original outputs and four constrained outputs. With a 384-token limit, all outputs parse and the requested name appears in eight original and six constrained outputs, illustrating the influence of generation length. No generated code or benchmark tests were executed because a sufficiently strong isolation boundary was unavailable. These static observations therefore do not establish correctness or functional robustness.
+**Abstract.** This exploratory static study examines one small model's generated Python on 32 HumanEval tasks disjoint from the pilot, under original and no-recursion instructions with two generation limits. Requested top-level function names appear in 27/32 original versus 21/32 constrained responses at 192 tokens, and 32/32 versus 28/32 at 384 tokens. No generated code or benchmark tests were executed; these static measurements do not establish correctness or functional robustness.
 
 **Reference:** Patotricks15, *Code Generation Robustness* — [GitHub repository](https://github.com/Patotricks15/code-generation-robustness).
 
