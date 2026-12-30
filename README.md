@@ -100,9 +100,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Symmetry and Rotation Robustness* — [GitHub repository](https://github.com/Patotricks15/rotation-symmetry-research).
 
-### 17. Effective Representation Dimension — Pilot
+### 17. Effective Representation Dimension — Expanded Exploratory Study
 
-**Abstract.** Eight Fashion-MNIST networks are compared using the participation ratio of the covariance spectrum of their hidden activations. The exploratory Spearman correlation with test accuracy is 0.643 across widths and seeds. This statistic describes linear spectral concentration, not general nonlinear intrinsic dimensionality, and the comparison is not causal.
+**Abstract.** This exploratory study compares hidden-representation covariance spectra before and after training in 24 Fashion-MNIST networks spanning four widths, two sampled splits and three model seeds. The spectral participation ratio decreases after training in every paired run; mean test accuracy ranges from 79.73% to 81.14% across widths. The networks share a test subset and some training samples overlap. Participation ratio is a linear spectral summary, not a general nonlinear intrinsic-dimension estimate, and these observations do not establish causality.
 
 **Reference:** Patotricks15, *Effective Representation Dimension* — [GitHub repository](https://github.com/Patotricks15/representation-dimension-study).
 
