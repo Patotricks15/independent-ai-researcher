@@ -64,9 +64,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *LLM Calibration Audit* — [GitHub repository](https://github.com/Patotricks15/llm-calibration-audit).
 
-### 11. Human Preference Audit — Pilot
+### 11. Human Preference Audit — Expanded Exploratory Study
 
-**Abstract.** This pilot compares a small language model's forced choices with preference labels inferred from Reddit votes and timing in Stanford Human Preferences. Across 32 short-input posts and four counterbalanced conditions per pair, agreement averages 54.7% (bootstrap 95% interval 47.7%–62.5%), while a longer-response baseline agrees on 59.4% of pairs. Choices change under label and position swaps. The sample is small and nonrepresentative; these inferred labels do not establish universal preferences or general alignment.
+**Abstract.** This exploratory audit compares a small language model's forced choices with Reddit-vote-derived labels on 128 held-out short-input Stanford Human Preferences posts, using four counterbalanced conditions per post. Mean agreement is 52.9%, versus 64.1% for a longer-response heuristic; swapping labels changes 62.1% of paired choices. The sample is nonrepresentative, labels are inferred rather than direct judgments, and results from one model and prompt do not establish general alignment.
 
 **Reference:** Patotricks15, *Human Preference Audit* — [GitHub repository](https://github.com/Patotricks15/human-preference-audit).
 
