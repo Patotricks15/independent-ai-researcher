@@ -40,9 +40,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *LLM Contamination Audit* — [GitHub repository](https://github.com/Patotricks15/llm-contamination-audit).
 
-### 7. LLM Judge Bias Audit — Pilot
+### 7. LLM Judge Bias Audit — Expanded exploratory audit
 
-**Abstract.** This controlled pilot investigates answer-position, label, and verbosity effects in an LLM judge using synthetic arithmetic questions. Answer order and label assignment are varied independently. In 192 forced-choice comparisons, Qwen2.5-0.5B-Instruct selected label A every time, including when A appeared second. The finding is specific to this model, prompt, and synthetic setup; it does not establish a general position or verbosity bias.
+**Abstract.** This audit investigates answer-position, label and wording effects across three small local LLM judges, using SHP preference pairs, ARC-Challenge factual pairs and synthetic controls. Across 6,144 forced-choice judgments, answer position and label assignment are varied independently under two instructions. Qwen2.5-1.5B agreed with the ARC target in 0.699 versus 0.602 of balanced comparisons under the two instructions; its SHP agreement was below a longer-answer baseline in this sample. Results are exploratory: each group contains 64 short items from one sampling seed, SHP preferences are inferred from Reddit activity, and the forced-choice protocol does not establish general judge behavior.
 
 **Reference:** Patotricks15, *LLM Judge Bias Audit* — [GitHub repository](https://github.com/Patotricks15/llm-judge-bias-audit).
 
