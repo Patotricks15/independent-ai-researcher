@@ -76,9 +76,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Code Generation Robustness* — [GitHub repository](https://github.com/Patotricks15/code-generation-robustness).
 
-### 13. Distribution Distance and Performance Shift — Pilot
+### 13. Distribution Distance and Performance Shift — Expanded Exploratory Study
 
-**Abstract.** This pilot compares sliced Wasserstein distance and RBF MMD² in a CIFAR-10 model's representation space with classification error across nine image perturbation conditions. Spearman correlations are 0.58 and 0.60 respectively. The same test images are reused across conditions, and the model has only 28% clean test accuracy, so these correlations do not establish independent evidence or general predictive power.
+**Abstract.** Five CIFAR-10 CNN runs compare sliced Wasserstein distance and RBF MMD² in representation space with error across nine image conditions. Spearman correlations are positive but variable, ranging from 0.533 to 0.917 across runs and metrics. The data samples overlap, conditions reuse test images, and clean accuracies range only from 27.7% to 33.3%. These exploratory associations are not causal evidence or a validated shift detector.
 
 **Reference:** Patotricks15, *Distribution Distance and Performance Shift* — [GitHub repository](https://github.com/Patotricks15/distribution-shift-metrics).
 
