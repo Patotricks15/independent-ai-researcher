@@ -94,9 +94,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Neural Networks as Dynamical Systems* — [GitHub repository](https://github.com/Patotricks15/neural-dynamics-research).
 
-### 16. Symmetry and Rotation Robustness — Pilot
+### 16. Symmetry and Rotation Robustness — Expanded Exploratory Study
 
-**Abstract.** Two small CIFAR-10 CNNs are compared with and without training-time rotation augmentation, using held-out rotations between −30° and +30°. At +30°, accuracy is 26.0% without augmentation and 24.4% with it in this run. Both models perform poorly on clean images, and a single seed cannot establish whether augmentation generally helps or hurts.
+**Abstract.** This exploratory CIFAR-10 study compares rotation augmentation against no augmentation across five paired CNN seeds and seven test angles. Mean accuracy without versus with augmentation is 28.24% versus 27.76% at 0°, and 26.07% versus 26.81% at +30°. The weak models, shared training and test samples, and interpolation artifacts limit interpretation; the results do not establish a general augmentation benefit or mathematical equivariance.
 
 **Reference:** Patotricks15, *Symmetry and Rotation Robustness* — [GitHub repository](https://github.com/Patotricks15/rotation-symmetry-research).
 
