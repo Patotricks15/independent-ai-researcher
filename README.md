@@ -184,6 +184,12 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Search Confidence* — [GitHub repository](https://github.com/Patotricks15/qdrant-search-confidence).
 
+### 31. Probability Calibration in a PyTorch Transformer — Exploratory Study
+
+**Abstract.** This study adds global and input-dependent temperature heads to a frozen causal Transformer and evaluates them on previously recorded ARC-Challenge logits. Across five overlapping calibration splits, mean original-condition NLL is 1.4952 without calibration, 1.1475 with global temperature and 1.1989 with the adaptive head; accuracy remains 52.34%. The adaptive head does not outperform global temperature on average in this setting. Results reuse one model and test set and do not establish calibration for unconstrained answers or new distributions.
+
+**Reference:** Patotricks15, *Transformer Probability Calibration* — [GitHub repository](https://github.com/Patotricks15/transformer-probability-calibration).
+
 ## Shared research themes
 
 - **Shortcut audits:** test whether simple artifacts explain benchmark results better than the intended signal.
