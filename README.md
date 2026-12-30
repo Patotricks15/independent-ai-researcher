@@ -142,9 +142,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant ANN Recall* — [GitHub repository](https://github.com/Patotricks15/qdrant-ann-recall).
 
-### 24. Qdrant Quantization — Pilot
+### 24. Qdrant Quantization — Expanded Exploratory Study
 
-**Abstract.** Scalar and binary vector quantization are compared with float32 search, with and without rescoring. In this experiment, scalar quantization without rescoring retained 0.976 of exact top-ten neighbors, while binary retained 0.563; binary rescoring increased this to 0.741. Allocated collection-directory bytes include original vectors and indexing structures, and no RAM savings or general speedup is claimed.
+**Abstract.** This exploratory study compares float32, scalar-int8 and binary Qdrant search on SciFact and NFCorpus, with rescoring and two HNSW search depths. At `ef=128`, binary quantization without rescoring reduces mean nDCG@10 relative to float32 by 0.064 and 0.037, respectively; rescoring narrows both differences. Results are conditional on single index builds, one embedding model and non-default settings. No RAM savings or general speedup is established.
 
 **Reference:** Patotricks15, *Qdrant Quantization Audit* — [GitHub repository](https://github.com/Patotricks15/qdrant-quantization-audit).
 
