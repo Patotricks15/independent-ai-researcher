@@ -58,9 +58,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Embedding Compression Audit* — [GitHub repository](https://github.com/Patotricks15/embedding-compression-audit).
 
-### 10. LLM Calibration Audit — Pilot
+### 10. LLM Calibration Audit — Expanded Study
 
-**Abstract.** This pilot evaluates the confidence of Qwen2.5-0.5B-Instruct on a sample of 64 four-choice ARC-Challenge test questions, independently varying answer labels and presentation order. In the original condition, accuracy is 48.4%; temperature fitted on a separate validation sample reduces 10-bin ECE from 0.317 to 0.188 and NLL from 1.583 to 1.180, without changing accuracy. Reversing labels or presentation order frequently changes the selected answer. Results are conditional on forced-choice letter tokens and are limited to one small model and sample; TruthfulQA was not evaluated.
+**Abstract.** This exploratory audit evaluates Qwen2.5-0.5B-Instruct on 256 four-choice ARC-Challenge test questions under four answer-label and presentation-order conditions. Accuracy ranges from 37.9% to 52.3%; temperature fitted on 128 separate validation questions reduces test NLL in all four conditions. The intervention confounds label identity with displayed label sequence, the sample partly overlaps the pilot, and results are limited to one model and benchmark. TruthfulQA was not evaluated.
 
 **Reference:** Patotricks15, *LLM Calibration Audit* — [GitHub repository](https://github.com/Patotricks15/llm-calibration-audit).
 
