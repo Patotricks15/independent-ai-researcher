@@ -118,15 +118,15 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Laplace Uncertainty* — [GitHub repository](https://github.com/Patotricks15/laplace-uncertainty-study).
 
-### 20. Probability Calibration — Pilot
+### 20. Probability Calibration — Expanded study
 
-**Abstract.** Platt scaling and isotonic regression are fitted on held-out calibration data for a random forest trained on UCI Bank Marketing. Ten-bin ECE decreases from 0.0164 to 0.0088 and 0.0081 respectively, while isotonic NLL is worse than the uncalibrated model. A constant-prevalence predictor has near-zero ECE but substantially worse Brier score, illustrating why calibration alone is insufficient; row-level splitting cannot rule out repeated-client leakage.
+**Abstract.** This study compares logistic, forest and gradient-boosted models with Platt and isotonic calibration across UCI Bank Marketing and Adult, five seeds, and three calibration-set sizes. On Bank's date-ordered split, the forest's mean 10-bin ECE falls from 0.229 to 0.185 with full-sample Platt calibration but remains high; test prevalence is substantially higher than training prevalence. On Adult, isotonic calibration with only 250 examples has substantially worse clipped log loss than with the full calibration partition. Reused test records, a single temporal split and possible repeated clients limit generalization.
 
 **Reference:** Patotricks15, *Probability Calibration* — [GitHub repository](https://github.com/Patotricks15/probability-calibration-research).
 
-### 21. Double Descent — Pilot
+### 21. Double Descent — Expanded study
 
-**Abstract.** Minimum-norm regression on random Fourier features is evaluated on two Fashion-MNIST classes while model width crosses 256 training observations. Across three feature seeds, median test MSE peaks near 256 features and declines by width 512, both with clean and partially corrupted training labels. The images are shared across seeds, and the result is specific to this dataset and interpolation setup.
+**Abstract.** Random-feature regression is evaluated on two Fashion-MNIST binary tasks, three training sizes, five seeds, clean and corrupted labels, and three ridge penalties. At 256 training examples, minimum-norm test MSE shows a large interpolation peak and declines as width increases; ridge markedly attenuates the peak in these settings. The findings depend on feature scaling and numerical conditioning, use overlapping samples and do not establish the same behavior in deep-network training.
 
 **Reference:** Patotricks15, *Double Descent* — [GitHub repository](https://github.com/Patotricks15/double-descent-research).
 
