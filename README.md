@@ -136,9 +136,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Out-of-Distribution Detection* — [GitHub repository](https://github.com/Patotricks15/ood-detection-research).
 
-### 23. Qdrant Approximate Versus Exact Search — Pilot
+### 23. Qdrant Approximate Versus Exact Search — Expanded study
 
-**Abstract.** This pilot evaluates HNSW against exact Qdrant search over public SciFact embeddings. With m=8, increasing ef from 16 to 128 increased mean recall of the exact top ten from 0.892 to 0.996; relevance and batch timing were also measured. Results reflect one small collection, one model, and a single shared-host timing run, not production latency guarantees.
+**Abstract.** HNSW is compared with independently verified exact Qdrant rankings over SciFact and NFCorpus, across 18 collection builds and 72 parameter settings. For m=8, increasing ef from 16 to 128 changes mean exact-neighbor recall from 0.896 to 0.996 on SciFact and from 0.819 to 0.980 on NFCorpus. Relevance and sequential HTTP latency are also measured; two small biomedical datasets, one embedding model and a shared host limit generalization and latency claims.
 
 **Reference:** Patotricks15, *Qdrant ANN Recall* — [GitHub repository](https://github.com/Patotricks15/qdrant-ann-recall).
 
