@@ -112,9 +112,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Sparsity and Weight Pruning* — [GitHub repository](https://github.com/Patotricks15/neural-network-pruning-study).
 
-### 19. Laplace Uncertainty — Pilot
+### 19. Laplace Uncertainty — Expanded Exploratory Study
 
-**Abstract.** A regularized logistic model distinguishes sitting from standing using UCI HAR, comparing a point estimate, a Gaussian Laplace approximation, and an ensemble bootstrapped by training subject. Their test accuracies are close, ranging from 85.8% to 86.1%. The posterior approximation is local, observations within a subject are dependent, and the experiment does not establish an exact decomposition of uncertainty.
+**Abstract.** This exploratory UCI HAR study compares regularized logistic point estimates, Gaussian Laplace approximations and subject-bootstrap ensembles across five training-subject splits. The ensemble has lower test NLL than the point estimate in all five splits, although accuracy does not always improve. The splits share the same nine test subjects and overlapping training subjects; the local posterior approximation and conditional bootstrap do not establish an exact decomposition of uncertainty or universal superiority.
 
 **Reference:** Patotricks15, *Laplace Uncertainty* — [GitHub repository](https://github.com/Patotricks15/laplace-uncertainty-study).
 
