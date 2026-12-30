@@ -160,9 +160,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Filtered Search* — [GitHub repository](https://github.com/Patotricks15/qdrant-filtered-search).
 
-### 27. Qdrant Index Growth and Drift — Pilot
+### 27. Qdrant Index Growth and Drift — Expanded Exploratory Study
 
-**Abstract.** Vectors are inserted in a fixed random-projection order to simulate changing distributions, comparing an incrementally updated index with a fresh rebuild at each corpus size. Both retain approximately 0.99 recall of exact top-ten neighbors in this small experiment. The order is synthetic and changes in distribution are confounded with collection size.
+**Abstract.** This exploratory Qdrant study compares incremental indexes with fresh rebuilds at three corpus sizes on SciFact and NFCorpus, using random and synthetic projection-based insertion orders across three seeds. Full-corpus incremental-minus-rebuilt recall differences range from −0.0006 to +0.0040 across the four dataset/order combinations; conditional query-bootstrap intervals include zero. These intervals do not establish equivalence. Corpus growth and distribution shift remain confounded, and findings depend on the tested index configuration and small biomedical collections.
 
 **Reference:** Patotricks15, *Qdrant Index Drift* — [GitHub repository](https://github.com/Patotricks15/qdrant-index-drift).
 
