@@ -178,9 +178,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Chunking Research* — [GitHub repository](https://github.com/Patotricks15/qdrant-chunking-research).
 
-### 30. Selective Retrieval and Confidence — Pilot
+### 30. Selective Retrieval and Confidence — Expanded study
 
-**Abstract.** Top similarity and the top-two similarity margin are evaluated as abstention scores for retrieval. A logistic model trained on 150 calibration queries reaches Brier 0.164 and ten-bin ECE 0.097 on 150 held-out queries when predicting whether the top document is judged relevant. Incomplete judgments, one small split, and bin-sensitive ECE prevent general claims about answer confidence.
+**Abstract.** Exact Qdrant retrieval confidence is evaluated on SciFact and NFCorpus with ten overlapping query splits and calibration transfer in both directions. A logistic model uses top similarity and the top-two margin to predict judged top-document relevance. A threshold targeting 20% coverage on SciFact accepts only 6.8% of NFCorpus queries; in the reverse direction it accepts 44.7% of SciFact queries. Incomplete judgments, two biomedical datasets and one embedding model limit generalization; retrieval relevance is not answer correctness.
 
 **Reference:** Patotricks15, *Qdrant Search Confidence* — [GitHub repository](https://github.com/Patotricks15/qdrant-search-confidence).
 
