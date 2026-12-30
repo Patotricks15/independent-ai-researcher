@@ -130,9 +130,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Double Descent* — [GitHub repository](https://github.com/Patotricks15/double-descent-research).
 
-### 22. Out-of-Distribution Detection — Pilot
+### 22. Out-of-Distribution Detection — Expanded Exploratory Study
 
-**Abstract.** Maximum softmax and negative energy are tested for distinguishing CIFAR-10 images from SVHN digits, with thresholds selected only from in-distribution validation data. AUROC is 0.568 and 0.570 respectively, and most OOD images are accepted at the selected thresholds. Results are limited to one weak CIFAR classifier, one seed, and a single pair of datasets.
+**Abstract.** This exploratory study evaluates maximum softmax and negative energy for detecting SVHN digits and uniform pixel noise as out-of-distribution relative to CIFAR-10, using five CNN seeds and thresholds selected from in-distribution validation data. Mean ID-positive AUROC against SVHN is 0.451 and 0.495, respectively; all noise images are accepted at the selected thresholds. The classifiers are weak, all seeds share one data split, and neither OOD source represents the full range of deployment shifts.
 
 **Reference:** Patotricks15, *Out-of-Distribution Detection* — [GitHub repository](https://github.com/Patotricks15/ood-detection-research).
 
