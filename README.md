@@ -46,9 +46,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *LLM Judge Bias Audit* — [GitHub repository](https://github.com/Patotricks15/llm-judge-bias-audit).
 
-### 8. RAG Conflict Audit — Pilot
+### 8. RAG Conflict Audit — Expanded Exploratory Study
 
-**Abstract.** This pilot evaluates retrieval and generation when synthetic source documents disagree. BM25 retrieved both relevant documents for all 12 test questions, but none of the 24 standard conflicting-context outputs mentioned both values or used a conflict-related word under simple surface checks. Some responses were visibly truncated, and the automatic indicators do not establish factual accuracy or citation correctness. These results are preliminary and require evaluation on richer public datasets.
+**Abstract.** This exploratory study evaluates two small local language models on 24 synthetic questions with conflicting source documents, comparing standard and cautious instructions in both document orders. BM25 retrieved both relevant documents for all questions. For Qwen2.5-0.5B-Instruct, an indicator requiring both values and a conflict word appeared in 0/48 standard and 18/48 cautious outputs; for SmolLM2-360M-Instruct, it appeared in 0/48 under either instruction. Outputs from each question are paired, and some may be truncated. Lexical indicators do not establish correct conflict handling or attribution; richer natural documents and human evaluation remain necessary.
 
 **Reference:** Patotricks15, *RAG Conflict Audit* — [GitHub repository](https://github.com/Patotricks15/rag-conflict-audit).
 
