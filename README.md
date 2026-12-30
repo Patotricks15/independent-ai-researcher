@@ -82,9 +82,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Distribution Distance and Performance Shift* — [GitHub repository](https://github.com/Patotricks15/distribution-shift-metrics).
 
-### 14. Low-Rank LLM Weights — Pilot
+### 14. Low-Rank LLM Weights — Expanded Exploratory Study
 
-**Abstract.** This experiment approximates the first attention query matrix of Qwen2.5-0.5B-Instruct with low-rank factors and evaluates a short WikiText-2 prefix. Rank-64 SVD yields perplexity 30.274 versus 30.263 for the original, whereas a rank-128 random subspace yields 34.702. Only one matrix is replaced: rank 64 reduces total model parameters by approximately 0.139%, and no practical speedup or broad model-quality claim is established.
+**Abstract.** This exploratory study evaluates low-rank replacements for individual attention query matrices in two layers of Qwen2.5-0.5B-Instruct on 2,032 WikiText-2 token predictions. Tested SVD replacements show smaller NLL increases than rank-128 random-subspace controls for this prefix. Replacing one matrix at rank 64 reduces total model parameters by approximately 0.139%. Results cover one model and a short text prefix; neither broad model quality nor a practical speedup is established.
 
 **Reference:** Patotricks15, *Low-Rank LLM Weights* — [GitHub repository](https://github.com/Patotricks15/low-rank-llm-compression).
 
