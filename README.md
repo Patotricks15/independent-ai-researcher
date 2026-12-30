@@ -106,9 +106,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Effective Representation Dimension* — [GitHub repository](https://github.com/Patotricks15/representation-dimension-study).
 
-### 18. Sparsity and Weight Pruning — Pilot
+### 18. Sparsity and Weight Pruning — Expanded Study
 
-**Abstract.** Global unstructured magnitude pruning is compared with three random masks on one trained Fashion-MNIST network, without retraining. At 50% zeroed weights, magnitude pruning retains 80.1% accuracy, while one random mask achieves 47.0%. The tensors remain dense, so no actual memory reduction or speedup was measured.
+**Abstract.** This exploratory Fashion-MNIST study compares global magnitude and random unstructured pruning across two MLP widths, three model seeds, five sparsity levels and mask-preserving fine-tuning. At 95% masked weights, mean accuracy after fine-tuning was 80.37% versus 66.77% for width 64, and 80.46% versus 75.33% for width 128, for magnitude versus random pruning. Results are limited to one dataset and architecture family, with no independently replicated masks within each model and no matched unpruned continuation. Tensors remain dense; no actual memory reduction or speedup was measured.
 
 **Reference:** Patotricks15, *Sparsity and Weight Pruning* — [GitHub repository](https://github.com/Patotricks15/neural-network-pruning-study).
 
