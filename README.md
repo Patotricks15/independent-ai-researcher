@@ -172,9 +172,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Embedding Geometry* — [GitHub repository](https://github.com/Patotricks15/qdrant-embedding-geometry).
 
-### 29. Document Chunking for Retrieval — Pilot
+### 29. Document Chunking for Retrieval — Expanded Exploratory Study
 
-**Abstract.** Full-document and chunk-level Qdrant retrieval are compared on the first 1,000 SciFact documents and 70 test queries with judged relevant documents in that subset. Full-document nDCG@10 is 0.788, versus 0.809–0.812 for the tested 64-word chunks; chunk retrieval uses more vectors and considers more initial candidates. Restricted qrels, the small query set, and the different candidate budgets limit comparison.
+**Abstract.** This exploratory study compares exact full-document and chunk-level Qdrant retrieval on sampled 1,000-document subsets of SciFact and NFCorpus. SciFact nDCG differences have paired query-bootstrap intervals including zero; on NFCorpus, 64-word chunks with 25% overlap improve mean nDCG@10 by 0.0208 over full documents while using 4.66 times as many vectors. These results condition on one subset per dataset, one embedding model, restricted relevance judgments and different candidate budgets; they do not establish production efficiency or causality.
 
 **Reference:** Patotricks15, *Qdrant Chunking Research* — [GitHub repository](https://github.com/Patotricks15/qdrant-chunking-research).
 
