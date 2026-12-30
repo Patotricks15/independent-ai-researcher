@@ -154,9 +154,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Hybrid Retrieval* — [GitHub repository](https://github.com/Patotricks15/qdrant-hybrid-retrieval).
 
-### 26. Filtered Qdrant Search — Pilot
+### 26. Filtered Qdrant Search — Expanded Study
 
-**Abstract.** This experiment compares approximate filtered search with filtered exact search under synthetic metadata predicates. At approximately 0.7% eligibility, creating a payload index before ingestion yielded 1.000 exact-neighbor recall, versus 0.101 when creating it afterward in the measured run; the latter also returned fewer than ten results for all queries. The unusually low full-scan threshold and index-construction timing are deliberate experimental conditions, not default behavior or a general production claim.
+**Abstract.** This exploratory study evaluates 576 filtered-search conditions across SciFact and NFCorpus, using two synthetic metadata constructions, three seeds, two payload-index creation orders, two full-scan thresholds and two search depths. All exact search batches are independently checked against NumPy. With uniform payloads, a 5% requested eligibility fraction, `ef=128` and a deliberately low 10 KB threshold, after-ingest indexing yielded mean recalls of 0.021 and 0.032 on SciFact and NFCorpus, respectively, and every query returned fewer than ten results; before-ingest indexing yielded 1.000 recall and no underfill in those conditions. A higher threshold and projection-based payloads produced substantially different results. These findings are conditional on small biomedical datasets, synthetic metadata and non-default settings; the planner's execution path was not observed.
 
 **Reference:** Patotricks15, *Qdrant Filtered Search* — [GitHub repository](https://github.com/Patotricks15/qdrant-filtered-search).
 
