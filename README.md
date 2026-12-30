@@ -88,9 +88,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Low-Rank LLM Weights* — [GitHub repository](https://github.com/Patotricks15/low-rank-llm-compression).
 
-### 15. Neural Networks as Dynamical Systems — Pilot
+### 15. Neural Networks as Dynamical Systems — Expanded Exploratory Study
 
-**Abstract.** A shared learned vector field is discretized using Euler or Heun steps for human-activity recognition, with held-out participants and matched input perturbations. Clean test accuracy ranges from 94.77% to 94.91% across the three configurations. This comparison uses a single training seed, and equal field evaluations do not imply equal execution time.
+**Abstract.** This exploratory UCI HAR study compares independently trained Euler and Heun shared-field models across five paired seeds and five input-noise levels. At noise standard deviation 0.4, mean accuracy is 92.39% for Euler-8 and 92.40% for Heun-4; the paired difference is 0.007 percentage points, with a bootstrap interval spanning zero. One subject split and nine test subjects limit generalization; equal field evaluations do not imply equal training cost.
 
 **Reference:** Patotricks15, *Neural Networks as Dynamical Systems* — [GitHub repository](https://github.com/Patotricks15/neural-dynamics-research).
 
@@ -166,9 +166,9 @@ An independent research portfolio investigating AI-generated content, benchmark 
 
 **Reference:** Patotricks15, *Qdrant Index Drift* — [GitHub repository](https://github.com/Patotricks15/qdrant-index-drift).
 
-### 28. Embedding Geometry and Retrieval — Pilot
+### 28. Embedding Geometry and Retrieval — Expanded Exploratory Study
 
-**Abstract.** Exact Qdrant search is used to study the distribution of document appearances in query top-ten results and the relationship between similarity margins and relevance. The top-1 versus top-2 margin has a Spearman correlation of 0.549 with nDCG@10. This descriptive correlation does not establish a causal explanation, and the experiment uses one embedding model and dataset.
+**Abstract.** Exact Qdrant search is used to study document exposure and the association between top-1 versus top-2 similarity margins and nDCG@10 on SciFact and NFCorpus. Spearman correlations are 0.549 and 0.224, respectively. These observational associations do not establish causality and are limited to one embedding model, two biomedical datasets and incomplete relevance judgments.
 
 **Reference:** Patotricks15, *Qdrant Embedding Geometry* — [GitHub repository](https://github.com/Patotricks15/qdrant-embedding-geometry).
 
